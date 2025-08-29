@@ -1,0 +1,12 @@
+int broken(int a, int b) {
+    float x;
+    x = a + "hello";        
+    c = 5;                  
+    y = 2.0;                
+    return true;            
+}
+
+void main() {
+    println broken(1);      
+    println undeclared();   
+}

@@ -1,0 +1,5 @@
+void main()
+{
+    print "The factorial of 8 is ";
+    print factorial(8);
+}

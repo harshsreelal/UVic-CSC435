@@ -1,0 +1,11 @@
+int compute(int x, float y) {
+    int[5] a;
+    if (x < y) {
+        print "smaller";
+    }
+    return x + 1;
+}
+
+void main() {
+    println compute(3, 4.5);
+}

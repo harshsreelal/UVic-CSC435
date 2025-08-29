@@ -1,0 +1,13 @@
+void helper() {
+    boolean flag;
+    flag = true;
+    if (flag) {
+        print "Inside if";
+    } else {
+        print "Inside else";
+    }
+}
+
+void main() {
+    helper();
+}

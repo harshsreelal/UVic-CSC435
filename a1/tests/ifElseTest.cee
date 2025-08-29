@@ -1,0 +1,11 @@
+void main(int x, int y)
+{
+    if (x < y)
+    {
+        print "x is less";
+    }
+    else
+    {
+        print "x is not less";
+    }
+}

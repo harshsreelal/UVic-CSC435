@@ -1,0 +1,13 @@
+PROG hello
+FUNC main()V
+{
+    CALL hello_world();
+}
+
+
+FUNC hello_world()V
+{
+    TEMP 0:U;
+    T0 := "Hello world";
+    PRINTLNU T0;
+}

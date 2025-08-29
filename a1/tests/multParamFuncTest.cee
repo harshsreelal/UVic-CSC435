@@ -1,0 +1,11 @@
+int add3(int a, int b, int c)
+{
+    return a + b + c;
+}
+
+void main()
+{
+    int sum;
+    sum = add3(1, 2, 3);
+    println sum;
+}

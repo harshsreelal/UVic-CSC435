@@ -1,0 +1,10 @@
+PROG PrintProg
+FUNC main()V
+{
+    TEMP 0:U;
+    TEMP 1:I;
+    T0 := "Result: ";
+    PRINTU T0;
+    T1 := 42;
+    PRINTLNI T1;
+}

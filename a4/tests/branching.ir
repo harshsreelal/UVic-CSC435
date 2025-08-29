@@ -1,0 +1,16 @@
+PROG ConditionalTest
+FUNC test()V
+{
+    TEMP 0:I;
+    TEMP 1:I;
+    TEMP 2:I;
+    T0 := 10;
+    T1 := 5;
+    T2 := T0 I== T1;
+    IF T2 GOTO Ltrue;
+    PRINTLNI T0;
+    GOTO Lend;
+Ltrue:;
+    PRINTLNI T1;
+Lend:;
+}

@@ -1,0 +1,31 @@
+int compute(int x, int y) {
+    return x * y + 1;
+}
+
+void main() {
+    println compute(3, 4);
+}
+
+int doubleIt(int x) {
+    return x * 2;
+}
+
+int tripleThenDouble(int x) {
+    return doubleIt(x * 3);
+}
+
+void main() {
+    println tripleThenDouble(2);
+}
+
+void sayHello() {
+    println "Hello";
+    return;
+}
+
+int max(int a, int b) {
+    if (a < b) {
+        return a;
+    }
+    return b;
+}

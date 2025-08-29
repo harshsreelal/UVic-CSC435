@@ -1,0 +1,9 @@
+int get(int arr[3], int index) {
+    return arr[index];
+}
+
+void main() {
+    int nums[3];
+    nums[0] = 7;
+    print(get(nums, 0));
+}

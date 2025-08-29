@@ -1,0 +1,17 @@
+int square(int x)
+{
+    return x * x;
+}
+
+void greet()
+{
+    print "Hi!";
+}
+
+void main()
+{
+    int result;
+    result = square(5);
+    println result;
+    greet();
+}
